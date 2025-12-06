@@ -1,0 +1,87 @@
+.user-card {
+  background-color: var(--primary-color);
+  display: flex;
+  justify-content: center;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  height: 600px;
+}
+
+.user-card__image-section {
+  display: flex;
+  justify-content: center;
+  padding: 2em;
+  width: 25%;
+}
+
+.user-card__avatar {
+  border-radius: 100%;
+  width: 120px;
+  height: 120px;
+}
+
+.user-card__info-section {
+  padding: 2em 2em 0 0;
+  width: 75%;
+}
+
+.user-card__infos,
+.user-card__bio,
+.user-card__stats {
+  margin-bottom: 2em;
+}
+
+.user-card__name {
+  display: inline;
+}
+
+.user-card__date {
+  color: var(--secondary-text-color);
+  float: right;
+  font-size: 12px;
+}
+
+.user-card__username {
+  color: var(--secondary-text-color);
+}
+
+.user-card__bio {
+  color: var(--secondary-text-color);
+}
+
+.user-card__stats {
+  background-color: var(--bg-color);
+  border-radius: var(--border-radius);
+  padding: 1em;
+}
+
+.user-card__stats table {
+  width: 100%;
+}
+
+.user-card__stats th {
+  width: 33%;
+  color: var(--secondary-text-color);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.user-card__stats td {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.user-card__links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1em 0;
+}
+
+.user-card__links a {
+  color: var(--primary-text-color);
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  font-size: 14px;
+}

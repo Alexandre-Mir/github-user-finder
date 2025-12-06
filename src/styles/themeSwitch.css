@@ -1,0 +1,16 @@
+.theme-switch-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.button-theme-switch {
+  display: flex;
+  align-items: center;
+  padding: 1em;
+}
+
+.button-theme-switch:hover {
+  cursor: pointer;
+}

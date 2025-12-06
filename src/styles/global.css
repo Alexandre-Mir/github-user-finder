@@ -1,0 +1,22 @@
+@import url(./variables.css);
+
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/700.css";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+input,
+button,
+a {
+  all: unset;
+}
+
+#root {
+  background-color: var(--bg-color);
+  color: var(--primary-text-color);
+}
